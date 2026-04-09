@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AgendaMe IO Admin</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      background: #ede7f6;
+      color: #5e3d8c;
+      text-align: center;
+    }
+
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    a {
+      display: block;
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .play {
+      background: #5e3d8c;
+      color: white;
+    }
+
+    .app {
+      background: #ddd;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h1>AgendaMe IO Admin</h1>
+    <p>Redirigiendo a tu tienda...</p>
+
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.agendameioadmin&hl=es_CL">
+      Google Play
+    </a>
+
+    <a class="app" href="https://apps.apple.com/cl/app/agendame-io-admin/id1566077135">
+      App Store
+    </a>
+  </div>
+
+  <script>
+    const ua = navigator.userAgent.toLowerCase();
+
+    if (ua.includes("android")) {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.agendameioadmin&hl=es_CL";
+    } else if (ua.includes("iphone") || ua.includes("ipad")) {
+      window.location.href = "https://apps.apple.com/cl/app/agendame-io-admin/id1566077135";
+    }
+  </script>
+</body>
+</html>
